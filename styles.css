@@ -1,0 +1,19 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  font-family: Arial;
+}
+
+#ui {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  color: white;
+}
+
+#interaction {
+  display: none;
+  margin-top: 10px;
+  background: black;
+  padding: 5px;
+}
